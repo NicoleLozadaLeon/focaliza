@@ -1,0 +1,25 @@
+# Lista blanca: se ignora TODO y solo se publican el notebook ejecutado, el informe y los gráficos.
+# Nunca se suben microdatos, CSV, bases limpias ni el entorno.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+!/04_notebooks/
+/04_notebooks/*
+!/04_notebooks/auditoria_focaliza_ia.ipynb
+
+!/05_outputs/
+/05_outputs/*
+!/05_outputs/figuras/
+/05_outputs/figuras/*
+!/05_outputs/figuras/*.png
+
+!/07_informe/
+/07_informe/*
+!/07_informe/informe_final.docx
+
+# por si acaso, aunque estén en una carpeta permitida
+*.csv
+*.sav
+*.parquet

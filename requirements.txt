@@ -1,0 +1,16 @@
+# Entorno del proyecto Focaliza-IA — Python 3.12 (no usar 3.14)
+# Crear:   py -3.12 -m venv .venv
+# Instalar: .venv\Scripts\python.exe -m pip install -r requirements.txt
+# Kernel:  .venv\Scripts\python.exe -m ipykernel install --user --name focaliza-ia --display-name "Python 3.12 (Focaliza-IA)"
+pyreadstat==1.3.8
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+fairlearn==0.15.0
+shap==0.54.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pyarrow==26.0.1
+ipykernel==7.4.0
+nbconvert==7.17.2
