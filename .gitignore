@@ -19,6 +19,12 @@
 /07_informe/*
 !/07_informe/informe_final.docx
 
+# anexos de gobernanza (texto, sin datos)
+!/06_gobernanza/
+/06_gobernanza/*
+!/06_gobernanza/paso11_supervision_seguridad_responsabilidad.md
+!/06_gobernanza/paso12_impacto_social_riesgos.md
+
 # por si acaso, aunque estén en una carpeta permitida
 *.csv
 *.sav
