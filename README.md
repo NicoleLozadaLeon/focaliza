@@ -8,7 +8,7 @@
 
 | Archivo | Qué demuestra |
 |---|---|
-| [04_notebooks/auditoria_focaliza_ia.ipynb](04_notebooks/auditoria_focaliza_ia.ipynb) | **Notebook ejecutado de principio a fin** (33 celdas de código con sus salidas): limpieza, sesgos, modelos, fairness con intervalos por diseño, mitigación con el mismo presupuesto, SHAP, privacidad y gobernanza |
+| [04_notebooks/auditoria_focaliza_ia.ipynb](04_notebooks/auditoria_focaliza_ia.ipynb) | **Notebook ejecutado de principio a fin** (34 celdas de código con sus salidas): limpieza, sesgos, modelos con intervalo pareado del AUC y calibración, fairness con intervalos por diseño, mitigación con el mismo presupuesto, SHAP, privacidad y gobernanza |
 | [07_informe/informe_final.docx](07_informe/informe_final.docx) | **Informe final** en formato de artículo científico de la Revista 3i (12 páginas) |
 | [06_gobernanza/paso11_supervision_seguridad_responsabilidad.md](06_gobernanza/paso11_supervision_seguridad_responsabilidad.md) | Anexo: supervisión humana, capacidad operativa, seguridad, **matriz RACI completa** y protocolo de alertas |
 | [06_gobernanza/paso12_impacto_social_riesgos.md](06_gobernanza/paso12_impacto_social_riesgos.md) | Anexo: impacto social, simulación expandida con intervalo y **matriz de riesgos completa** |
@@ -20,7 +20,8 @@ Todos los valores son cálculos propios sobre el conjunto de prueba (3 818 hogar
 
 | Indicador | Valor |
 |---|---|
-| AUC (regresión logística / XGBoost) | 0,796 / 0,802 |
+| AUC (regresión logística / XGBoost) | 0,796 / 0,802; diferencia pareada 0,005 (IC 95 % por diseño: −0,001 a 0,012), no significativa |
+| Calibración de XGBoost (ponderada) | 37,6 % predicho vs. 37,5 % observado; subestima la pobreza urbana (29,8 % vs. 31,2 %) y sobreestima la rural (53,9 % vs. 50,6 %) |
 | Hogares pobres excluidos (FNR global) | 44,3 % (641 de 1 448) |
 | **FNR urbana vs. rural** | **55,4 % vs. 23,8 %**: brecha de 31,6 pts, IC 95 % por diseño (UPM/estrato) de 27,2 a 36,2 |
 | FNR por sexo de la jefatura | 47,7 % (mujer) vs. 42,5 % (hombre): 5,2 pts, IC 95 % de 0,2 a 10,0 |
@@ -37,6 +38,7 @@ Todos los valores son cálculos propios sobre el conjunto de prueba (3 818 hogar
 | `shap_global.png` | Importancia global de las variables (SHAP) |
 | `shap_caso_tipo_excluido_urbano.png` | Caso tipo del hogar pobre urbano excluido: Figura 2 del informe |
 | `shap_caso_tipo_excluido_rural.png` | Caso tipo del hogar pobre rural excluido |
+| `calibracion_xgb_area.png` | Curva de calibración de XGBoost, total y por área |
 
 ## Cómo reproducir
 
